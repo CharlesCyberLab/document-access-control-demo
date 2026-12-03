@@ -17,4 +17,4 @@ def home():
 def doc(number):
     if can_read(current_user, number):
         return f"Allowed: document {number}"
-    return "Access denied"
+    return "Access denied", 403
