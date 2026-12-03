@@ -8,7 +8,7 @@ The app decides who gets in using the can_read check. If someone tries to open a
 
 ## Finding
 
-When access is denied, the server log still records 200, which means the request succeeded. Someone reviewing only the logs would think access was allowed, while the web page denied it. A denied request should be logged as 403.
+When access is denied, the server log records 403, which means the request was refused, and the web page denied it. Meanwhile, an allowed request would be logged as 200, which indicates that the request was successful, and the web page allowed it.
 
 ## Screenshots
 
